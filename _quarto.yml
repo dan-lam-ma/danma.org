@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Dan L. Ma"
+  site-url: "https://www.danma.org"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: cv.qmd
+        text: CV
+      - href: nsf.qmd
+        text: NSF GRFP
+  page-footer:
+    left: "Dan L. Ma · Harvard University"
+    right: "Last updated December 2026"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    smooth-scroll: true

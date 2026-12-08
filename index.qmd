@@ -1,0 +1,44 @@
+---
+title: "Dan L. Ma"
+about:
+  template: trestles
+  image: files/headshot.jpg
+  image-width: 14em
+  image-shape: rounded
+  links:
+    - text: Email
+      href: mailto:danma@fas.harvard.edu
+    - text: CV
+      href: cv.qmd
+    - text: ORCID
+      href: https://orcid.org/0000-0003-4523-5420
+    # - text: SSRN   # add the author's SSRN page once the paper is live
+---
+
+I am a son of Vietnamese refugees, first-generation college graduate, member of the LGBTQ+
+community, former Pell Grant recipient, product of Title I schools, and empirical social scientist.
+
+I am pursuing my J.D. and Ph.D. in Public Policy (Economics Track) at Harvard University as a
+[National Science Foundation Graduate Research Fellow](https://www.nsfgrfp.org/),
+[James M. and Cathleen D. Stone PhD Scholar in Inequality and Wealth Concentration](https://inequality.hks.harvard.edu/people/dan-ma),
+[HKS Carr-Ryan Center for Human Rights Global LGBTQI+ Student Leadership Fellow](https://www.hks.harvard.edu/centers/carr-ryan/our-work/news-announcements/announcing-carr-ryan-center-human-rights-2026-27),
+and an affiliate of the [Center for American Political Studies](https://caps.gov.harvard.edu/directory/dan-ma/).
+I study the political economy of education, gender, and sexual orientation.
+
+From 2023 to 2024, I completed graduate-level economics and education coursework and audited Civil
+Rights Litigation at Stanford University as a recipient of the
+[Stanford Graduate Fellowship](https://vpge.stanford.edu/fellowships-funding/sgf) and the
+[Enhancing Diversity in Graduate Education Fellowship](https://vpge.stanford.edu/fellowships-funding/vpge-fellowships/edge-doctoral-fellowship-program).
+
+I was previously a Predoctoral Research Fellow at Harvard Kennedy School working with Professor
+Will Dobbie and Professor Crystal Yang on
+[Reducing Racial Bias in Bail Decisions](https://www.socialscienceregistry.org/trials/6871).
+
+My mission is to conduct economics research to uncover the structural barriers and institutional
+mechanisms that perpetuate inequities, limit economic mobility, and sustain discrimination based
+on race, gender identity, socioeconomic status, and sexual orientation. I am dedicated to
+generating insights that are useful to policymakers, educators, and community leaders to help
+inform evidence-based interventions and institutional reforms necessary for achieving equity in
+education, labor markets, and broader society.
+
+**Contact:** danma@fas.harvard.edu
