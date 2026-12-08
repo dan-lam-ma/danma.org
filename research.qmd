@@ -2,7 +2,7 @@
 title: "Research"
 ---
 
-## Working paper
+## Working Papers
 
 ::: {.paper}
 [[Female School Board Representation and Student Mental Health](papers/female-school-board-mental-health.qmd)]{.paper-title}
@@ -26,7 +26,7 @@ results are consistent with citizen-candidate models, in which an election decid
 priorities are implemented.
 :::
 
-## Work in progress
+## Works in Progress
 
 ::: {.paper}
 [The Wedge That Did Not Split: Popular Policy, Party Votes and Transgender Policy in the American States]{.paper-title}
@@ -60,4 +60,40 @@ priorities are implemented.
 
 ::: {.paper}
 [Lasting Distress after Destructive Wildfires]{.paper-title}
+:::
+
+## Research Assistance
+
+Papers I contributed to as a research assistant. The authors are listed first; my contribution follows each entry.
+
+::: {.paper}
+[Alexander L. Chen (Harvard Law School, 2025–2026)]{.paper-title}
+
+- Chen, Alexander L. "[Queer Collective Rights](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5392485)." *Georgetown Law Journal* 115 (forthcoming).  
+  [Contribution: Edited the manuscript and cite-checked its citations for publication.]{.paper-meta}
+:::
+
+::: {.paper}
+[Will Dobbie and Crystal Yang (Harvard Kennedy School, Predoctoral Research Fellow, 2021–2023)]{.paper-title}
+
+- Dobbie, Will, and Crystal S. Yang. "The Role of Beliefs in Driving Racial Discrimination: Experimental Evidence from the U.S. Pretrial System." Work in progress.  
+  [Contribution: Helped administer a field experiment with judges testing informational interventions to reduce racial bias in bail decisions; managed partnerships with legal organizations.]{.paper-meta}
+- Cullen, Zoë, Will Dobbie, and Mitchell Hoffman. 2023. "[Increasing the Demand for Workers with a Criminal Record](https://doi.org/10.1093/qje/qjac029)." *Quarterly Journal of Economics* 138 (1): 103–50.  
+  [Contribution: Conducted empirical analyses and produced figures.]{.paper-meta}
+- Alsan, Marcella, and Crystal S. Yang. 2024. "[Fear and the Safety Net: Evidence from Secure Communities](https://doi.org/10.1162/rest_a_01250)." *Review of Economics and Statistics* 106 (6): 1427–41.  
+  [Contribution: Developed the replication package; contributed to the code for the final figures and tables; edited drafts.]{.paper-meta}
+:::
+
+::: {.paper}
+[David Card (UC Berkeley, 2020–2021)]{.paper-title}
+
+- Card, David, Stefano DellaVigna, Patricia Funk, and Nagore Iriberri. 2022. "[Gender Differences in Peer Recognition by Economists](https://doi.org/10.3982/ECTA18027)." *Econometrica* 90 (5): 1937–71.  
+  [Contribution: Contributed to constructing and validating a dataset from the text of economists' CVs.]{.paper-meta}
+:::
+
+::: {.paper}
+[Zachary Bleemer (UC Berkeley, 2019–2020)]{.paper-title}
+
+- Bleemer, Zachary, and Aashish Mehta. 2022. "[Will Studying Economics Make You Rich? A Regression Discontinuity Analysis of the Returns to College Major](https://doi.org/10.1257/app.20200447)." *American Economic Journal: Applied Economics* 14 (2): 1–22.  
+  [Contribution: Assembled data on major requirements and contributed to the regression discontinuity analysis of student transcript data.]{.paper-meta}
 :::
