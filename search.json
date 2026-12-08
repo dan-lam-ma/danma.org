@@ -7,6 +7,27 @@
     "text": "Download CV (PDF)"
   },
   {
+    "objectID": "papers/female-school-board-mental-health.html",
+    "href": "papers/female-school-board-mental-health.html",
+    "title": "Female School Board Representation and Student Mental Health",
+    "section": "",
+    "text": "Download PDF Latest version (Google Drive)\nWorking paper. Comments welcome: danma@fas.harvard.edu"
+  },
+  {
+    "objectID": "papers/female-school-board-mental-health.html#abstract",
+    "href": "papers/female-school-board-mental-health.html#abstract",
+    "title": "Female School Board Representation and Student Mental Health",
+    "section": "Abstract",
+    "text": "Abstract\nDoes electing women to local office change policy priorities, and the outcomes those priorities target? I study this question using California’s school board elections from 2005 to 2022. In their statements published in official county voter guides, female candidates mention student mental health or wellbeing more often than male candidates (20.2 versus 12.2 percent). Using 6.4 million student survey responses, I compare districts where a female candidate narrowly won a seat and a male candidate narrowly lost with those where the reverse happened. I find that a narrow female win reduces the share of students reporting chronic sadness or hopelessness during the winner’s term in office by 1.22 percentage points (s.e. 0.46), from 31.6 percent; the estimate for self-reported suicidal ideation is −0.71 points (0.38). In publicly available meeting minutes, a larger share of female school board members’ motions relates to mental health services, school climate or safety than their male colleagues’. In the third and fourth years of the term, when the reduction in sadness is largest, districts where the female candidate narrowly won are 5.1 percentage points more likely to employ a school counselor (s.e. 2.7) and 24.3 points more likely among districts that had none in the school year before the election (s.e. 9.8). The results are consistent with citizen-candidate models, in which an election decides whose priorities are implemented.\nKeywords: school boards; student mental health; regression discontinuity; elections; descriptive representation\nJEL: D72, H75, I12, I21"
+  },
+  {
+    "objectID": "papers/female-school-board-mental-health.html#citation",
+    "href": "papers/female-school-board-mental-health.html#citation",
+    "title": "Female School Board Representation and Student Mental Health",
+    "section": "Citation",
+    "text": "Citation\nMa, Dan L. 2026. “Female School Board Representation and Student Mental Health.” Working paper, Harvard University.\n@techreport{ma2026female,\n  author      = {Ma, Dan L.},\n  title       = {Female School Board Representation and Student Mental Health},\n  institution = {Harvard University},\n  type        = {Working Paper},\n  year        = {2026},\n  month       = {December},\n  url         = {https://www.danma.org/papers/female-school-board-mental-health.html}\n}"
+  },
+  {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
