@@ -1,10 +1,12 @@
 ---
 title: "Dan L. Ma"
+pagetitle: "Dan L. Ma (Dan Ma)"
 format:
   html:
     include-in-header:
       text: |
-        <meta name="description" content="Dan L. Ma is a PhD student in Public Policy (economics track) at Harvard University studying the political economy of education, race, gender, and sexual orientation.">
+        <meta name="description" content="Dan L. Ma (Dan Ma) is a PhD student in Public Policy (economics track) at Harvard University studying the political economy of education, race, gender, and sexual orientation.">
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Dan L. Ma", "alternateName": ["Dan Ma"], "url": "https://www.danma.org/", "image": "https://www.danma.org/files/headshot.jpg", "jobTitle": "PhD student in Public Policy (Economics Track)", "affiliation": {"@type": "CollegeOrUniversity", "name": "Harvard University"}, "email": "mailto:danma@fas.harvard.edu", "knowsAbout": ["political economy", "economics of education", "race", "gender", "sexual orientation"], "sameAs": ["https://caps.gov.harvard.edu/directory/dan-ma/", "https://inequality.hks.harvard.edu/people/dan-ma"]}</script>
 about:
   template: trestles
   image: files/headshot.jpg
