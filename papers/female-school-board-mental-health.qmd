@@ -1,0 +1,65 @@
+---
+title: "Female School Board Representation and Student Mental Health"
+author: "Dan L. Ma"
+date: "2026-12-08"
+date-format: "MMMM YYYY"
+open-graph:
+  description: "Working paper by Dan L. Ma (Harvard University). Close school board elections in California, 2005-2022: a narrow female win lowers the share of students reporting chronic sadness or hopelessness."
+format:
+  html:
+    include-in-header:
+      text: |
+        <meta name="description" content="Working paper by Dan L. Ma (Harvard University). Close school board elections in California, 2005-2022: a narrow female win lowers the share of students reporting chronic sadness or hopelessness.">
+        <meta name="citation_title" content="Female School Board Representation and Student Mental Health">
+        <meta name="citation_author" content="Ma, Dan L.">
+        <meta name="citation_publication_date" content="2026/12/08">
+        <meta name="citation_technical_report_institution" content="Harvard University">
+        <meta name="citation_pdf_url" content="https://www.danma.org/papers/Ma_Female_School_Board_Representation_and_Student_Mental_Health.pdf">
+        <meta name="citation_abstract_html_url" content="https://www.danma.org/papers/female-school-board-mental-health.html">
+        <meta name="citation_keywords" content="School boards; Student mental health; Regression discontinuity; Elections; Descriptive representation">
+        <meta name="citation_language" content="en">
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "Female School Board Representation and Student Mental Health", "name": "Female School Board Representation and Student Mental Health", "author": {"@type": "Person", "name": "Dan L. Ma", "affiliation": {"@type": "Organization", "name": "Harvard University"}, "url": "https://www.danma.org"}, "datePublished": "2026-12-08", "abstract": "Does electing women to local office change policy priorities, and the outcomes those priorities target? I study this question using California's school board elections from 2005 to 2022. In their statements published in official county voter guides, female candidates mention student mental health or wellbeing more often than male candidates (20.2 versus 12.2 percent). Using 6.4 million student survey responses, I compare districts where a female candidate narrowly won a seat and a male candidate narrowly lost with those where the reverse happened. I find that a narrow female win reduces the share of students reporting chronic sadness or hopelessness during the winner's term in office by 1.22 percentage points (s.e. 0.46), from 31.6 percent; the estimate for self-reported suicidal ideation is −0.71 points (0.38). In publicly available meeting minutes, a larger share of female school board members' motions relates to mental health services, school climate or safety than their male colleagues'. In the third and fourth years of the term, when the reduction in sadness is largest, districts where the female candidate narrowly won are 5.1 percentage points more likely to employ a school counselor (s.e. 2.7) and 24.3 points more likely among districts that had none in the school year before the election (s.e. 9.8). The results are consistent with citizen-candidate models, in which an election decides whose priorities are implemented.", "keywords": ["school boards", "student mental health", "regression discontinuity", "elections", "descriptive representation"], "url": "https://www.danma.org/papers/female-school-board-mental-health.html", "encoding": {"@type": "MediaObject", "contentUrl": "https://www.danma.org/papers/Ma_Female_School_Board_Representation_and_Student_Mental_Health.pdf", "encodingFormat": "application/pdf"}, "funder": {"@type": "Organization", "name": "National Science Foundation"}}</script>
+---
+
+[Download PDF](Ma_Female_School_Board_Representation_and_Student_Mental_Health.pdf){.btn .btn-primary}
+[Latest version (Google Drive)](https://drive.google.com/file/d/1KPqZD1VlsdhtgV4k7wJrg_VRFS4DN8OX/view){.btn .btn-outline-secondary}
+
+Working paper. Comments welcome: [danma@fas.harvard.edu](mailto:danma@fas.harvard.edu)
+
+## Abstract
+
+Does electing women to local office change policy priorities, and the outcomes those priorities
+target? I study this question using California's school board elections from 2005 to 2022. In
+their statements published in official county voter guides, female candidates mention student
+mental health or wellbeing more often than male candidates (20.2 versus 12.2 percent). Using 6.4
+million student survey responses, I compare districts where a female candidate narrowly won a
+seat and a male candidate narrowly lost with those where the reverse happened. I find that a
+narrow female win reduces the share of students reporting chronic sadness or hopelessness during
+the winner's term in office by 1.22 percentage points (s.e. 0.46), from 31.6 percent; the
+estimate for self-reported suicidal ideation is −0.71 points (0.38). In publicly available
+meeting minutes, a larger share of female school board members' motions relates to mental health
+services, school climate or safety than their male colleagues'. In the third and fourth years of
+the term, when the reduction in sadness is largest, districts where the female candidate narrowly
+won are 5.1 percentage points more likely to employ a school counselor (s.e. 2.7) and 24.3 points
+more likely among districts that had none in the school year before the election (s.e. 9.8). The
+results are consistent with citizen-candidate models, in which an election decides whose
+priorities are implemented.
+
+**Keywords:** school boards; student mental health; regression discontinuity; elections; descriptive representation  
+**JEL:** D72, H75, I12, I21
+
+## Citation
+
+Ma, Dan L. 2026. "Female School Board Representation and Student Mental Health." Working paper, Harvard University.
+
+```bibtex
+@techreport{ma2026female,
+  author      = {Ma, Dan L.},
+  title       = {Female School Board Representation and Student Mental Health},
+  institution = {Harvard University},
+  type        = {Working Paper},
+  year        = {2026},
+  month       = {December},
+  url         = {https://www.danma.org/papers/female-school-board-mental-health.html}
+}
+```

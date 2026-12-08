@@ -5,8 +5,8 @@ title: "Research"
 ## Working paper
 
 ::: {.paper}
-[Female School Board Representation and Student Mental Health]{.paper-title}
-[[PDF]](https://drive.google.com/file/d/1KPqZD1VlsdhtgV4k7wJrg_VRFS4DN8OX/view)
+[[Female School Board Representation and Student Mental Health](papers/female-school-board-mental-health.qmd)]{.paper-title}
+[[PDF]](papers/Ma_Female_School_Board_Representation_and_Student_Mental_Health.pdf)
 
 Does electing women to local office change policy priorities, and the outcomes those priorities
 target? I study this question using California's school board elections from 2005 to 2022. In

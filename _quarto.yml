@@ -3,11 +3,15 @@ project:
   output-dir: _site
   resources:
     - CNAME
+    - d6472ecb0b5dedfe987f92e881c78b63.txt
 
 website:
   title: "Dan L. Ma"
   site-url: "https://www.danma.org"
   favicon: files/favicon.png
+  description: "Dan L. Ma, PhD student in Public Policy (economics track) at Harvard University. Political economy of education, race, gender, and sexual orientation."
+  open-graph: true
+  twitter-card: true
   navbar:
     left:
       - href: index.qmd

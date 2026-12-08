@@ -1,5 +1,10 @@
 ---
 title: "Dan L. Ma"
+format:
+  html:
+    include-in-header:
+      text: |
+        <meta name="description" content="Dan L. Ma is a PhD student in Public Policy (economics track) at Harvard University studying the political economy of education, race, gender, and sexual orientation.">
 about:
   template: trestles
   image: files/headshot.jpg
