@@ -7,6 +7,7 @@ project:
 website:
   title: "Dan L. Ma"
   site-url: "https://www.danma.org"
+  favicon: files/favicon.png
   navbar:
     left:
       - href: index.qmd
@@ -18,6 +19,7 @@ website:
   page-footer:
     left: "Dan L. Ma · Harvard University"
     right: "Last updated December 2026"
+    center: "Trees icon by [Icons8](https://icons8.com)"
 
 format:
   html:
