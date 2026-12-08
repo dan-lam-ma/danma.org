@@ -1,0 +1,28 @@
+/*-- scss:defaults --*/
+$forest: #1F6B45;
+$forest-dark: #174D31;
+$primary: $forest;
+$link-color: $forest;
+$link-hover-color: $forest-dark;
+$navbar-bg: #f8f9fa;
+$navbar-fg: #545555;
+$navbar-hl: $forest;
+
+/*-- scss:rules --*/
+a { text-decoration-color: rgba(31, 107, 69, 0.45); }
+a:hover { color: $forest-dark; }
+.btn-primary { background-color: $forest; border-color: $forest; }
+.btn-primary:hover, .btn-primary:focus { background-color: $forest-dark; border-color: $forest-dark; }
+.btn-outline-primary { color: $forest; border-color: $forest; }
+.btn-outline-primary:hover { background-color: $forest; border-color: $forest; color: #fff; }
+.quarto-title-meta-heading { color: #555; }
+div.quarto-about-trestles .about-entity .about-link {
+  color: $forest;
+  border-color: $forest;
+  text-decoration: none;
+}
+div.quarto-about-trestles .about-entity .about-link:hover {
+  color: #fff;
+  background-color: $forest;
+  border-color: $forest;
+}

@@ -18,9 +18,6 @@ about:
     # - text: SSRN   # add the author's SSRN page once the paper is live
 ---
 
-I am a son of Vietnamese refugees, first-generation college graduate, member of the LGBTQ+
-community, former Pell Grant recipient, product of Title I schools, and empirical social scientist.
-
 I am pursuing my J.D. and Ph.D. in Public Policy (Economics Track) at Harvard University as a
 [National Science Foundation Graduate Research Fellow](https://www.nsfgrfp.org/),
 [James M. and Cathleen D. Stone PhD Scholar in Inequality and Wealth Concentration](https://inequality.hks.harvard.edu/people/dan-ma),
