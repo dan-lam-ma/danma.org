@@ -15,8 +15,6 @@ website:
         text: Research
       - href: cv.qmd
         text: CV
-      - href: nsf.qmd
-        text: NSF GRFP
   page-footer:
     left: "Dan L. Ma · Harvard University"
     right: "Last updated December 2026"

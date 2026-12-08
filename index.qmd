@@ -10,8 +10,6 @@ about:
       href: mailto:danma@fas.harvard.edu
     - text: CV
       href: cv.qmd
-    - text: ORCID
-      href: https://orcid.org/0000-0003-4523-5420
     # - text: SSRN   # add the author's SSRN page once the paper is live
 ---
 
@@ -23,7 +21,7 @@ I am pursuing my J.D. and Ph.D. in Public Policy (Economics Track) at Harvard Un
 [James M. and Cathleen D. Stone PhD Scholar in Inequality and Wealth Concentration](https://inequality.hks.harvard.edu/people/dan-ma),
 [HKS Carr-Ryan Center for Human Rights Global LGBTQI+ Student Leadership Fellow](https://www.hks.harvard.edu/centers/carr-ryan/our-work/news-announcements/announcing-carr-ryan-center-human-rights-2026-27),
 and an affiliate of the [Center for American Political Studies](https://caps.gov.harvard.edu/directory/dan-ma/).
-I study the political economy of education, gender, and sexual orientation.
+I study the political economy of education, race, gender, and sexual orientation.
 
 From 2023 to 2024, I completed graduate-level economics and education coursework and audited Civil
 Rights Litigation at Stanford University as a recipient of the
