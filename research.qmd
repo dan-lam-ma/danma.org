@@ -62,6 +62,15 @@ priorities are implemented.
 [Lasting Distress after Destructive Wildfires]{.paper-title}
 :::
 
+## Other Papers
+
+::: {.paper}
+[[Access to Ethnic Studies in California Public Schools](https://doi.org/10.26300/5ffx-4727)]{.paper-title}
+[with Emily K. Penner]{.paper-meta}
+
+[EdWorkingPaper No. 23-886, Annenberg Institute at Brown University, 2023.]{.paper-meta}
+:::
+
 ## Research Assistance
 
 Papers I contributed to as a research assistant. The authors are listed first; my contribution follows each entry.
