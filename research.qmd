@@ -29,7 +29,7 @@ priorities are implemented.
 ## Works in Progress
 
 ::: {.paper}
-[The Wedge That Did Not Split: Popular Policy, Party Votes and Transgender Policy in the American States]{.paper-title}
+[The Wedge That Did Not Split: Popular Policy, Party Votes, and Transgender Policy in the American States]{.paper-title}
 :::
 
 ::: {.paper}
