@@ -1,0 +1,30 @@
+# Dan L. Ma (Dan Ma)
+
+> Dan L. Ma is a PhD student in Public Policy (economics track) at Harvard University, in the coordinated JD/PhD program with Harvard Law School. Ma studies the political economy of education, race, gender, and sexual orientation. Ma is a National Science Foundation Graduate Research Fellow and a James M. and Cathleen D. Stone PhD Scholar in Inequality and Wealth Concentration.
+
+Contact: danma@fas.harvard.edu. Website: https://www.danma.org/
+
+## Working paper
+
+- [Female School Board Representation and Student Mental Health](https://www.danma.org/papers/female-school-board-mental-health.html): Dan L. Ma, working paper, Harvard University, December 2026 ([PDF](https://www.danma.org/papers/Ma_Female_School_Board_Representation_and_Student_Mental_Health.pdf)). Uses California school board elections from 2005 to 2022 and 6.4 million student survey responses, and compares districts where a female candidate narrowly won a seat with districts where a male candidate narrowly won. A narrow female win reduces the share of students reporting chronic sadness or hopelessness during the winner's term by 1.22 percentage points (s.e. 0.46), from 31.6 percent. Keywords: school boards, student mental health, regression discontinuity, elections, descriptive representation. JEL: D72, H75, I12, I21.
+
+## Works in progress
+
+- The Wedge That Did Not Split: Popular Policy, Party Votes and Transgender Policy in the American States
+- Racial Density and Race-Based Harassment in Schools
+- Explaining LGBT Disparities in Police Stops
+- AI Disclosure, AI Detection, and Racial Discrimination in Hiring
+- Parental-Rights School Board Members and LGBTQ Students (with Kalie Pierce)
+- Messenger Identity and LGBTQ+ Stigma Reduction in Guyana (with SASOD Guyana)
+- Ending Math Tracks Without Integrating Classrooms
+- Lasting Distress after Destructive Wildfires
+
+## Other papers
+
+- [Access to Ethnic Studies in California Public Schools](https://doi.org/10.26300/5ffx-4727): Emily K. Penner and Dan Ma, EdWorkingPaper No. 23-886, Annenberg Institute at Brown University, 2023.
+
+## Pages
+
+- [Home and bio](https://www.danma.org/)
+- [Research](https://www.danma.org/research.html): papers, works in progress, and papers Ma contributed to as a research assistant (Ma is not an author of those).
+- [CV (PDF)](https://www.danma.org/files/Ma_CV.pdf)
