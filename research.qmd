@@ -41,7 +41,7 @@ priorities are implemented.
 :::
 
 ::: {.paper}
-[AI Disclosure, AI Detection and Racial Discrimination in Hiring]{.paper-title}
+[AI Disclosure, AI Detection, and Racial Discrimination in Hiring]{.paper-title}
 :::
 
 ::: {.paper}
