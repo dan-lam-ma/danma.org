@@ -5,8 +5,8 @@ format:
   html:
     include-in-header:
       text: |
-        <meta name="description" content="Dan L. Ma (Dan Ma) is a PhD student in Public Policy (economics track) at Harvard University studying the political economy of education, race, gender, and sexual orientation.">
-        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Dan L. Ma", "alternateName": ["Dan Ma"], "url": "https://www.danma.org/", "image": "https://www.danma.org/files/headshot.jpg", "jobTitle": "PhD student in Public Policy (Economics Track)", "affiliation": {"@type": "CollegeOrUniversity", "name": "Harvard University"}, "email": "mailto:danma@fas.harvard.edu", "knowsAbout": ["political economy", "economics of education", "race", "gender", "sexual orientation"], "sameAs": ["https://caps.gov.harvard.edu/directory/dan-ma/", "https://inequality.hks.harvard.edu/people/dan-ma"]}</script>
+        <meta name="description" content="Dan L. Ma (Dan Ma) is a PhD student in Public Policy (economics track) at Harvard Kennedy School, Harvard University, studying the political economy of education, race, gender, and sexual orientation.">
+        <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Dan L. Ma", "alternateName": ["Dan Ma"], "url": "https://www.danma.org/", "image": "https://www.danma.org/files/headshot.jpg", "jobTitle": "PhD student in Public Policy (Economics Track)", "affiliation": [{"@type": "CollegeOrUniversity", "name": "Harvard University"}, {"@type": "EducationalOrganization", "name": "Harvard Kennedy School", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "Harvard University"}}], "email": "mailto:danma@fas.harvard.edu", "knowsAbout": ["political economy", "economics of education", "race", "gender", "sexual orientation"], "sameAs": ["https://caps.gov.harvard.edu/directory/dan-ma/", "https://inequality.hks.harvard.edu/people/dan-ma"]}</script>
 about:
   template: trestles
   image: files/headshot.jpg
@@ -20,7 +20,8 @@ about:
     # - text: SSRN   # add the author's SSRN page once the paper is live
 ---
 
-I am pursuing my J.D. and Ph.D. in Public Policy (Economics Track) at Harvard University as a
+I am pursuing my J.D. at Harvard Law School and Ph.D. in Public Policy (Economics Track) at
+Harvard Kennedy School as a
 [National Science Foundation Graduate Research Fellow](https://www.nsfgrfp.org/),
 [James M. and Cathleen D. Stone PhD Scholar in Inequality and Wealth Concentration](https://inequality.hks.harvard.edu/people/dan-ma),
 [HKS Carr-Ryan Center for Human Rights Global LGBTQI+ Student Leadership Fellow](https://www.hks.harvard.edu/centers/carr-ryan/our-work/news-announcements/announcing-carr-ryan-center-human-rights-2026-27),

@@ -11,7 +11,7 @@ website:
   title: "Dan L. Ma (Dan Ma)"
   site-url: "https://www.danma.org"
   favicon: files/favicon.png
-  description: "Dan L. Ma, PhD student in Public Policy (economics track) at Harvard University. Political economy of education, race, gender, and sexual orientation."
+  description: "Dan L. Ma, PhD student in Public Policy (economics track) at Harvard Kennedy School, Harvard University. Political economy of education, race, gender, and sexual orientation."
   open-graph: true
   twitter-card: true
   navbar:
@@ -24,7 +24,7 @@ website:
       - href: cv.qmd
         text: CV
   page-footer:
-    left: "Dan L. Ma · Harvard University"
+    left: "Dan L. Ma · Harvard Kennedy School, Harvard University"
     right: "Last updated December 2026"
     center: "Trees icon by [Icons8](https://icons8.com)"
 
