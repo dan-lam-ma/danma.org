@@ -11,7 +11,7 @@ title: "Research"
 Does electing women to local office change policy priorities, and the outcomes those priorities
 target? I study this question using California's school board elections from 2005 to 2022. In
 their statements published in official county voter guides, female candidates mention student
-mental health or wellbeing more often than male candidates (20.2 versus 12.2 percent). Using 6.4
+mental health or wellbeing more often than male candidates (20.2 versus 12.0 percent). Using 6.4
 million student survey responses, I compare districts where a female candidate narrowly won a
 seat and a male candidate narrowly lost with those where the reverse happened. I find that a
 narrow female win reduces the share of students reporting chronic sadness or hopelessness during
