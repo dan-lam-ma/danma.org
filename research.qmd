@@ -83,6 +83,13 @@ Papers I contributed to as a research assistant. The authors are listed first; m
 :::
 
 ::: {.paper}
+[Claudia Goldin (Harvard University, 2025)]{.paper-title}
+
+- Goldin, Claudia. 2025. "[The Downside of Fertility](https://www.nber.org/papers/w34268)." NBER Working Paper 34268.  
+  [Contribution: Conducted research on economic demography, fertility and women's rights; helped with the paper's citations.]{.paper-meta}
+:::
+
+::: {.paper}
 [Will Dobbie and Crystal Yang (Harvard Kennedy School, Predoctoral Research Fellow, 2021–2023)]{.paper-title}
 
 - Dobbie, Will, and Crystal S. Yang. "The Role of Beliefs in Driving Racial Discrimination: Experimental Evidence from the U.S. Pretrial System." Work in progress.  
